@@ -21,24 +21,24 @@ The POSTGAP output is a tab-delimited file with many columns:
 19. *ld_snp_is_gwas_snp*	1 if LD SNP is one of the GWAS SNPs, 0 otherwise
 20. *vep_terms*	VEP consequence terms associated to LD_SNP
 21. *vep_sum*		Sum of consequence impacts of LD SNP across all transcripts of gene:
-				'HIGH': 4,
-				'MEDIUM': 3,
-				'LOW': 2,
-				'MODIFIER': 1,
-				'MODERATE': 1
+* 'HIGH': 4,
+* 'MEDIUM': 3,
+* 'LOW': 2,
+* 'MODIFIER': 1,
+* 'MODERATE': 1
 22. *vep_mean*	Mean of consequence impacts of LD SNP across all transcripts of gene:
-				'HIGH': 4,
-				'MEDIUM': 3,
-				'LOW': 2,
-				'MODIFIER': 1,
-				'MODERATE': 1
+* 'HIGH': 4,
+* 'MEDIUM': 3,
+* 'LOW': 2,
+* 'MODIFIER': 1,
+* 'MODERATE': 1
 23. *GTEx*		1 if LD SNP is an eQTL to the gene, with p-value < 2.5e-5 
 24. *VEP*		Max of consequence impacts of LD SNP across all transcripts of gene:
-				'HIGH': 4,
-				'MEDIUM': 3,
-				'LOW': 2,
-				'MODIFIER': 1,
-				'MODERATE': 1
+* 'HIGH': 4,
+* 'MEDIUM': 3,
+* 'LOW': 2,
+* 'MODIFIER': 1,
+* 'MODERATE': 1
 25. *Fantom5*		Score of FANTOM5 link between LD SNP and gene, normalised for FDR
 26. *DHS*		Score of ENCODE DHS link between LD SNP and gene, normalised for FDR
 27. *PCHiC*		Sum of scores of CHiCAGO links between LD SNP and gene across tissues, normalised for FDR

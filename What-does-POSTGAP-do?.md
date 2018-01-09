@@ -33,13 +33,13 @@ It queries a few databases for any evidence of cis-regulatory interactions on al
 
 For each relevant (Gene, SNP) pair:
 
-The *v2g_score* for that (Gene, SNP) pair is the sum of the above scores.
+* The *v2g_score* for that (Gene, SNP) pair is the sum of the above scores.
 
-The *gene_score* for that (Gene, SNP) pair is the v2g_score multiplied by the LD r2 between that SNP and the most significant nearby GWAS SNP.
+* The *gene_score* for that (Gene, SNP) pair is the v2g_score multiplied by the LD r2 between that SNP and the most significant nearby GWAS SNP.
 
-The *PICS* score for that SNP is (TODO)
+* The *PICS* score for that SNP is (TODO)
 
-The *total score* for that (Gene, SNP) pair is:
+* The *total score* for that (Gene, SNP) pair is:
 
 ((f(gene_score) + f(PICS)) / 2)^3
 

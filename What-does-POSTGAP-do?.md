@@ -1,5 +1,3 @@
-POSTGAP works in 5 stages:
-
 # 1. Extracting significant GWAS peaks
 
 If provided a diseases description(s), it attempts to map it to the [Experimental Factor Ontology (EFO)](https://www.ebi.ac.uk/efo/) using EMBL-EBI's [Zooma service](https://www.ebi.ac.uk/spot/zooma/).
@@ -32,3 +30,19 @@ It queries a few databases for any evidence of cis-regulatory interactions on al
 * [CHiCAGO](http://www.cell.com/cell/abstract/S0092-8674(16)31322-8) for Promoter Capture Hi-C links
 
 # 5. Synthesising results
+
+For each relevant (Gene, SNP) pair:
+
+The *v2g_score* for that (Gene, SNP) pair is the sum of the above scores.
+
+The *gene_score* for that (Gene, SNP) pair is the v2g_score multiplied by the LD r2 between that SNP and the most significant nearby GWAS SNP.
+
+The *PICS* score for that SNP is (TODO)
+
+The *total score* for that (Gene, SNP) pair is:
+
+((f(gene_score) + f(PICS)) / 2)^3
+
+where f is an ad hoc weighting function:
+
+f(X) = X * X^(1/3)

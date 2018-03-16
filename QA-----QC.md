@@ -1,4 +1,4 @@
-Several criteria are used to assess the correctness of the POSTGAP output (QC), in order to rapidly identify data errors or problems. These are used to check:
+Several criteria are used to assess the correctness of the POSTGAP output (QC), in order to rapidly identify data errors or problems. These are used to check:https://github.com/Ensembl/postgap/wiki/_new
 * Correct format of data values - e.g. Disease IDs must start with "EFO_".
 * Correct type of data values - e.g. <code>string</code>, <code>int</code>, <code>float</code>, <code>boolean</code>
 * Correct range of data values, e.g. value must be in the range 0.0 to 1.0 - i.e. [0.0, 1.0]

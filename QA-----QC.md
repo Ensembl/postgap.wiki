@@ -10,7 +10,7 @@ The following table specifies the ranges and values that each field can have.
 
 |ColName|ColIndex|Description|DataType|Range|Values|
 |-------|-------:|:----------|:-------|:----|:-----|
-ld_snp_rsID|0|SNP being tested|string|.|(rs\|ss)(\d*)|
+ld_snp_rsID|0|SNP being tested|string|.|(rs\|ss)(\d+)|
 chrom|1|SNP chromosome in GRCh37 assembly|.|.|1-22, X, Y|
 pos|2|SNP position in GRCh37 assembly|int|.|.|	
 GRCh38_chrom|3|SNP chromosome in GRCh38 assembly|string|.|.|	

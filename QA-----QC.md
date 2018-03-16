@@ -21,12 +21,12 @@ eas_maf|7|MAF|float|[0.0, 1.0]|.|
 eur_maf|8|MAF|float|[0.0, 1.0]|.|	
 sas_maf|9|MAF|float|[0.0, 1.0]|.|	
 gene_symbol|10|HGNC Gene Symbol|string|.|.|
-gene_id|11|.|.|.|^ENSG_.*$|	
+gene_id|11|.|string|.|^ENSG_.*$|	
 gene_chrom|12|.|.|.|.|	
 gene_tss|13|.|.|.|.|	
-GRCh38_gene_chrom|14|.|.|.|.|	
+GRCh38_gene_chrom|14|.|.|.|1-22, X, Y|	
 GRCh38_gene_pos|15|.|.|.|.|	
-disease_name|16|.|.|.|.|
+disease_name|16|.|.|.|^EFO_.*$|
 disease_efo_id|17|.|.|.|.|	
 score|18|.|.|.|.|
 rank|19|.|.|.|.|	

@@ -65,6 +65,5 @@ The components of the key are:
 * Gene_ID - the gene that the LD_SNP is assigned to
 * PMID - the publication that the GWAS_SNP to disease association is published in.
 
-There should be only one unique key in a release of POSTGAP
 
 

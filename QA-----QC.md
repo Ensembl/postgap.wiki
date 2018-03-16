@@ -9,11 +9,11 @@ The data format for the latest release of POSTGAP is defined below. The output i
 The following table specifies the ranges and values that each field can have.
 
 |ColName|ColIndex|Description|DataType|Range|Values|
-|--------|----:|----:|--:|-:|-:|
+|-------|-------:|:----------|:-------|:----|:-----|
 ld_snp_rsID|0|SNP being tested|string|.|(rs\|ss)(\d*)|
-chrom|1|.|.|.|1-22, X, Y|
-pos|2|.|int|.|.|	
-GRCh38_chrom|3|.|string|.|.|	
+chrom|1|SNP chromosome in GRCh37 assembly|.|.|1-22, X, Y|
+pos|2|SNP position in GRCh37 assembly|int|.|.|	
+GRCh38_chrom|3|SNP chromosome in GRCh38 assembly|string|.|.|	
 GRCh38_pos|4|.|int|.|.|		
 afr_maf|5|MAF|float|[0.0, 1.0]|.|		
 amr_maf|6|MAF|float|[0.0, 1.0]|.|		
@@ -21,14 +21,14 @@ eas_maf|7|MAF|float|[0.0, 1.0]|.|
 eur_maf|8|MAF|float|[0.0, 1.0]|.|	
 sas_maf|9|MAF|float|[0.0, 1.0]|.|	
 gene_symbol|10|HGNC Gene Symbol|string|.|.|
-gene_id|11|.|string|.|^ENSG_.*$|	
-gene_chrom|12|.|.|.|.|	
-gene_tss|13|.|.|.|.|	
-GRCh38_gene_chrom|14|.|.|.|1-22, X, Y|	
-GRCh38_gene_pos|15|.|.|.|.|	
+gene_id|11|.|string|.|^ENSG\d+$|	
+gene_chrom|12|Gene chromosome|string|.|1-22, X, Y|	
+gene_tss|13|Gene TSS|.|.|.|	
+GRCh38_gene_chrom|14|Gene chromosome in GRCh38 assembly|string|.|1-22, X, Y|	
+GRCh38_gene_pos|15|Gene TSS in GRCh38 assembly|.|.|.|	
 disease_name|16|.|.|.|.|
-disease_efo_id|17|.|.|.|^EFO_.*$|	
-score|18|.|.|.|.|
+disease_efo_id|17|.|.|.|^EFO_\d+$|	
+score|18|.|.|[0.0, 1.0]|.|
 rank|19|.|.|.|.|	
 r2|20|.|.|.|.|	
 cluster_id|21|.|.|.|.|

@@ -26,8 +26,8 @@ gene_chrom|12|.|.|.|.|
 gene_tss|13|.|.|.|.|	
 GRCh38_gene_chrom|14|.|.|.|1-22, X, Y|	
 GRCh38_gene_pos|15|.|.|.|.|	
-disease_name|16|.|.|.|^EFO_.*$|
-disease_efo_id|17|.|.|.|.|	
+disease_name|16|.|.|.|.|
+disease_efo_id|17|.|.|.|^EFO_.*$|	
 score|18|.|.|.|.|
 rank|19|.|.|.|.|	
 r2|20|.|.|.|.|	

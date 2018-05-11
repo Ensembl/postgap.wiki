@@ -1,1 +1,23 @@
-.
+In `lib/postgap/Reg.py` add an adaptor object at the second to last line, following the model below:
+
+```
+class My_Regulatory_Adaptor_Class(Reg_source):
+	display_name = "My new source of Regulatory Data"
+	def run(self, ld_snps, tissues):
+		"""
+			Extract Regulome score at sns of interest
+			Args:
+			* [ SNP ]
+			* [ string ]
+			Returntype: [ Regulatory_Evidence ]
+		"""
+		# Connect to DB, filter, etc...
+		return [Regulatory_Evidence(
+				snp = XXX, # SNP object, from the ld_snps list
+				source = self.display_name,
+				score = XXX, # Float, between 0 and 1
+				study XXX, # String
+				tissue = XXX, # String
+				info = XXX # Hash
+			)] #This is a list, you can have as many as you want
+```

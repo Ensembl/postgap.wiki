@@ -1,5 +1,3 @@
-# Configuring POSTGAP
-
 # Creating adaptors
 
 * [How do I create a new GWAS adaptor?](https://github.com/Ensembl/postgap/wiki/How-do-I-create-a-new-GWAS-adaptor%3F)

@@ -1,6 +1,6 @@
 In `lib/postgap/GWAS.py` add a new adaptor class at the second to last line, following the model below:
 ```
-class GWAS_DB(GWAS_source):
+class my_GWAS_Adaptor_Class(GWAS_source):
 	display_name = "My new source of GWAS"
 	
 	def run(self, diseases, iris):

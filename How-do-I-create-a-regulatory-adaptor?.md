@@ -16,8 +16,8 @@ class My_Regulatory_Adaptor_Class(Reg_source):
 				snp = XXX, # SNP object, from the ld_snps list
 				source = self.display_name,
 				score = XXX, # Float, between 0 and 1
-				study XXX, # String
-				tissue = XXX, # String
-				info = XXX # Hash
+				study XXX, # String or None
+				tissue = XXX, # String or None
+				info = XXX # Hash or None
 			)] #This is a list, you can have as many as you want
 ```

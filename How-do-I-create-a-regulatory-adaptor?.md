@@ -5,7 +5,7 @@ class My_Regulatory_Adaptor_Class(Reg_source):
 	display_name = "My new source of Regulatory Data"
 	def run(self, ld_snps, tissues):
 		"""
-			Extract Regulome score at sns of interest
+			Extract Regulome score at snps of interest
 			Args:
 			* [ SNP ]
 			* [ string ]

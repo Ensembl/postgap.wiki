@@ -4,21 +4,23 @@ Pseudo code for POSTGAP (master branch)
 Ed Mountjoy (15 March 2018)
 
 ##### Pre-process EFO/disease terms
-If EFOs are provided as input (can be EFO, HP, GO, Orphanet),
+If EFOs are provided as input (can be EFO, HP, GO, Orphanet),  
   use OLS to convert to IRI terms
-Else,
-  search for disease string using zooma and return top hit's EFO
+Else,  
+  search for disease string using zooma and return top hit's EFO  
+
 ##### Find child terms
 If child_terms flag is used, find all child terms for each IRI
 
 ##### Run using disease/efo as starting point
-If disease/efo terms used as starting point
-  Scan all disease DBs (GWAS Catalog, etc) to find SNPs associated with query disease
+If disease/efo terms used as starting point  
+  Scan all disease DBs (GWAS Catalog, etc) to find SNPs associated with query disease  
   Cluster associated GWAS SNPs based on LD
 
-  For each cluster:
-    Find variants in LD with the top GWAS hit
-    Using combined top SNP + all LD SNPS (cluster_SNPs) get SNP-gene evidence from each cis-regulatory source:
+  For each cluster:  
+    Find variants in LD with the top GWAS hit  
+
+    Using combined top SNP + all LD SNPS (cluster_SNPs) get SNP-gene evidence from each cis-regulatory source:  
 
       (1) GTEx
         Get list of genes within 1Mb of min/max SNP position

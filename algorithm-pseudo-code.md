@@ -3,6 +3,7 @@ Pseudo code for POSTGAP (master branch)
 
 Ed Mountjoy (15 March 2018)
 
+```
 ##### Pre-process EFO/disease terms
 If EFOs are provided as input (can be EFO, HP, GO, Orphanet),  
   use OLS to convert to IRI terms
@@ -128,7 +129,7 @@ If disease/efo terms used as starting point
         total score = ((A + B) / 2) ** 3
 
 Note: I don't think tissues are currently being weighted in any way
-
+```
 ##### Appendix 1: Example Fantom5 bed
 1. chrom
 2. chromStart

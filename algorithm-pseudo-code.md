@@ -69,7 +69,7 @@ If disease/efo terms used as starting point
         Extract all PCHIC intervals that overlap SNPs (using bedtools). Example PCHIC in Appendix 3 below.
         For each row in extracted PCHIC:
           Calc evidence score linking SNP to gene = score / (max score in dataset)
-        (Note: I don't know the source of this PCHIC data)
+        (probably from https://www.cell.com/cell/abstract/S0092-8674(16)31322-8)
 
       (6) Nearest gene
         For each SNP:

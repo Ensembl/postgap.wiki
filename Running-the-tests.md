@@ -1,3 +1,7 @@
+# Warning
+
+The tests are currently broken in multiple ways (internal errors plus irrelevant tests) therefore they should not be used to test your POSTGAP installation.
+
 This is the testing [README](https://github.com/Ensembl/postgap/blob/add-health-checks/tests/README.md)
 
 # Testing POSTGAP output

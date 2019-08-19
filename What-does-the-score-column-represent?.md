@@ -1,4 +1,4 @@
-The `score` value in column 28 is compute the sum of columns:
+The `score` value in column 28 of the basic out is the sum of columns:
 * Regulome                                                                                                        
 * VEP                                                                                                              
 * GTEx                                                                                                                     

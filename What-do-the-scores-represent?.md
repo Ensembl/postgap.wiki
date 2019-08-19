@@ -26,7 +26,9 @@ Mean of consequence impacts of LD SNP across all transcripts of gene:
 
 Maximum of all the above GTEx scores
 
-## VEP	Max of consequence impacts of LD SNP across all transcripts of gene:
+## VEP	
+
+Max of consequence impacts of LD SNP across all transcripts of gene:
 
 * 'HIGH': 4,
 * 'MEDIUM': 3,

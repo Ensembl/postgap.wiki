@@ -32,7 +32,7 @@ Maximum score of CHiCAGO links between LD SNP and gene across tissues, normalise
 
 1 if LD SNP is of Category 1 or 2, 0.5 if LD SNP in Category 3
 
-GERP	
+## GERP	
 
 GERP conservation score across mammalian species
 

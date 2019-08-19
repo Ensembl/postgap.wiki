@@ -1,5 +1,27 @@
 # Evidence specific scores:
 
+## vep_sum	
+
+Sum of consequence impacts of LD SNP across all transcripts of gene:
+* 'HIGH': 4,
+* 'MEDIUM': 3,
+* 'LOW': 2,
+* 'MODIFIER': 1,
+* 'MODERATE': 1
+
+## vep_mean	
+
+Mean of consequence impacts of LD SNP across all transcripts of gene:
+* 'HIGH': 4,
+* 'MEDIUM': 3,
+* 'LOW': 2,
+* 'MODIFIER': 1,
+* 'MODERATE': 1
+
+## GTEx__tissue_	
+
+1 - pvalue of association between the LD SNP and the Gene in GTEx for that tissue
+
 ## GTEx	
 
 Maximum of all the above GTEx scores
